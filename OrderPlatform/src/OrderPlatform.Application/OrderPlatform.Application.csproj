@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\OrderPlatform.Domain\OrderPlatform.Domain.csproj" />
+  </ItemGroup>
+
 </Project>

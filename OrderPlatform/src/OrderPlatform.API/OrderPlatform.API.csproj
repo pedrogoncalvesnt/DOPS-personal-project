@@ -18,4 +18,9 @@
     <Folder Include="Controllers\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\OrderPlatform.Application\OrderPlatform.Application.csproj" />
+    <ProjectReference Include="..\OrderPlatform.Domain\OrderPlatform.Domain.csproj" />
+  </ItemGroup>
+
 </Project>
