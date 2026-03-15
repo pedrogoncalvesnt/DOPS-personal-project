@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/1.Presentation/">
+    <Project Path="OrderPlatform.API.csproj" />
+  </Folder>
+  <Folder Name="/2.Core/">
+    <Project Path="../OrderPlatform.Application/OrderPlatform.Application.csproj" Id="83fee2e6-82ba-48d2-a7b0-b906b5229571" />
+    <Project Path="../OrderPlatform.Domain/OrderPlatform.Domain.csproj" Id="4ce2fe82-e56d-4874-9d15-003b1da01597" />
+  </Folder>
+  <Folder Name="/3.Infrastructure/">
+    <Project Path="../OrderPlatform.Infrastructure/OrderPlatform.Infrastructure.csproj" Id="51d0dcba-dc35-4f68-bc50-dc5fe328d3a6" />
+  </Folder>
+</Solution>
